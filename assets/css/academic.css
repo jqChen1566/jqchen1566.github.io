@@ -764,23 +764,27 @@
   background: #ffffff;
   padding: 1rem 1.25rem;
   border-top: 1px solid var(--ac-hero-border);
+  text-align: center;
 }
 
 .pub-figure img {
   display: block;
   width: 100%;
   height: auto;
+  margin: 0 auto;
   border-radius: 6px;
 }
 
 .pub-body {
   padding: 1.1rem 1.3rem 1.15rem;
+  text-align: center;
 }
 
 .pub-kicker {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
+  justify-content: center;
   gap: 0.55rem;
   margin-bottom: 0.6rem;
 }
@@ -814,7 +818,8 @@
   font-size: 1.04rem;
   line-height: 1.5;
   font-weight: 700;
-  margin: 0 0 0.45rem;
+  margin: 0 auto 0.45rem;
+  max-width: 46rem;
   letter-spacing: 0;
 }
 
@@ -843,16 +848,16 @@
   font-size: 0.85rem;
   line-height: 1.7;
   color: var(--ac-muted);
-  margin: 0 0 0.6rem;
-  padding-left: 0.75rem;
-  border-left: 2px solid var(--ac-accent-line);
+  margin: 0 auto 0.6rem;
+  max-width: 46rem;
 }
 
 .pub-summary {
   font-size: 0.9rem;
   line-height: 1.75;
   color: var(--ac-muted);
-  margin: 0 0 0.8rem;
+  margin: 0 auto 0.8rem;
+  max-width: 46rem;
 }
 
 .pub-doi {
