@@ -12,7 +12,7 @@ order: 1
 ## 教育经历
 
 - **暨南大学**，化学专业，本科（2025 级）
-- **佛山市第一中学**，高中（2022.06 — 2025.06）
+- **佛山市第一中学**，高中（2022.09 — 2025.06）
 
 ---
 
@@ -44,6 +44,8 @@ order: 1
 
 - **开源项目**
   — [fBlockKit](https://github.com/jqChen1566/fblockkit)：f 区强关联体系的计算工具箱
+  — [kramers-select](https://github.com/jqChen1566/kramers-select)：相对论多组态计算的旋量分辨活性空间选择
+  — [cppgrad](https://github.com/jqChen1566/cppgrad)：有效核势计算中核极化势的解析梯度
   — [JNUScout](https://github.com/jqChen1566/jnu-scout)：机器学习势驱动的反应路径搜索
   — [chemoton-network-map](https://github.com/jqChen1566/chemoton-network-map)：Chemoton 反应网络的结构图渲染
   — [metal-complex-learnability](https://github.com/jqChen1566/metal-complex-learnability)：3d–5f 金属配合物性质的机器学习研究代码
@@ -52,10 +54,12 @@ order: 1
 
 ## 荣誉与成就
 
+- **第十届全国化学类专业大学生科技活动交流会暨 2026 年“基础学科拔尖学生培养计划”化学研讨会 墙报展示**（2026.11，厦门大学，代表学院参展）
 - **第二届广东省大学生化学实验竞赛化学新实验设计赛 三等奖**（2026.07，主要成员）
 - **2026 年度暨南大学“AI+”应用创新大赛决赛 二等奖**（项目负责人）
 - **第 38 届中国化学奥林匹克竞赛初赛 二等奖**
 - **第三届全国大学生职业规划大赛学院决赛 一等奖**
+- **暨南大学校一等奖学金**（2025—2026 学年）
 
 ---
 
@@ -73,3 +77,4 @@ order: 1
 - **Email**：[chen_jianqi1566@163.com](mailto:chen_jianqi1566@163.com)
 - **教育邮箱**：[chenjq1566@stu2025.jnu.edu.cn](mailto:chenjq1566@stu2025.jnu.edu.cn)
 - **GitHub**：[@jqChen1566](https://github.com/jqChen1566)
+- **ORCID**：[0009-0007-4731-6044](https://orcid.org/0009-0007-4731-6044)
