@@ -1,0 +1,12 @@
+- date: "2026-12-19"
+  html: '论文 <a href="https://doi.org/10.1021/acs.jcim.6c03863">Complementary Roles of Bond-Restricted Attention and Geometry-Aware Message Passing in Transition-Metal Complex Property Prediction</a> 在线发表于 <em>Journal of Chemical Information and Modeling</em>（第二作者）。'
+- date: "2026-12-05"
+  html: '论文 <a href="https://doi.org/10.1039/d6qo01482h">Substrate-adaptive Pd activation and programmable stereocontrol in cooperative Pd/Co-catalyzed hydrophosphinylation of conjugated π-systems</a> 在线发表于 <em>Organic Chemistry Frontiers</em>（第二作者）。'
+- date: "2026-12"
+  html: '发布 <a href="https://github.com/jqChen1566/kramers-select">kramers-select</a> v0.1.6 与 <a href="https://github.com/jqChen1566/cppgrad">cppgrad</a> v0.3.7，并完成 Zenodo 归档。'
+- date: "2026-11"
+  html: '入选第十届全国化学类专业大学生科技活动交流会暨 2026 年“基础学科拔尖学生培养计划”化学研讨会墙报展示，赴厦门大学参展。'
+- date: "2026-10-24"
+  html: '博客发布 <a href="/posts/fblockkit/">fBlockKit</a>、<a href="/posts/jnuscout/">JNUScout</a>、<a href="/posts/chemoton-network-map/">chemoton-network-map</a> 项目介绍。'
+- date: "2026-08-20"
+  html: '预印本 <a href="https://doi.org/10.26434/chemrxiv.15007502/v2">Charge Dominates, Configuration Modulates: Lanthanide Frontier Orbital Energetics</a> 更新至 v2，发布于 ChemRxiv（第一作者）。'

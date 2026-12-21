@@ -2,6 +2,7 @@
 layout: guestbook
 icon: fas fa-comments
 order: 7
+nav: false
 comments: true
 ---
 

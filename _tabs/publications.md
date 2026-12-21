@@ -2,7 +2,7 @@
 layout: publications
 title: 论文
 icon: fas fa-book-open
-order: 2
+order: 3
 ---
 
 <p class="pub-intro">按类型分组，组内按发表时间倒序排列，持续更新。</p>

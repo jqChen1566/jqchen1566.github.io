@@ -4,98 +4,26 @@ layout: default
 
 {% include lang.html %}
 
-{% assign visible_posts = site.posts | where_exp: 'item', 'item.hidden != true' %}
-{% assign pinned_posts = visible_posts | where: 'pin', 'true' %}
-{% assign normal_posts = visible_posts | where_exp: 'item', 'item.pin != true' %}
-{% assign posts = pinned_posts | concat: normal_posts %}
-
 {% include academic-hero.html %}
 
-<div class="ac-section-head">
-  <h2>研究与项目</h2>
-  <a class="ac-archive-link" href="{{ '/archives/' | relative_url }}">全部归档 <i class="fas fa-arrow-right fa-xs" aria-hidden="true"></i></a>
-</div>
+<h2 class="ab-section-title">欢迎</h2>
+<section class="home-about">
+  <p>我是陈建棋，暨南大学化学专业 2025 级本科生，2025 年 9 月加入李娟教授课题组。研究方向为镧系、锕系与重元素的计算化学与化学信息学，关注强关联体系的电子结构方法、相对论效应，以及机器学习在重元素体系中的应用。</p>
+  <p>目前主持一项广东省大学生创新创业训练计划项目，参与一项省级大创项目，围绕 f 区配合物电子结构、金属配合物机器学习与过渡金属催化机理开展计算研究，并在 GitHub 维护多个开源计算化学工具。</p>
+  <div class="home-about-links">
+    <a href="{{ '/research/' | relative_url }}"><i class="fas fa-atom" aria-hidden="true"></i>研究方向</a>
+    <a href="{{ '/publications/' | relative_url }}"><i class="fas fa-book-open" aria-hidden="true"></i>论文</a>
+    <a href="{{ '/projects/' | relative_url }}"><i class="fas fa-code" aria-hidden="true"></i>项目</a>
+    <a href="{{ '/about/' | relative_url }}"><i class="fas fa-user" aria-hidden="true"></i>关于我</a>
+  </div>
+</section>
 
-<div id="post-list" class="flex-grow-1 px-xl-1">
-  {% for post in posts %}
-    <article class="card-wrapper card">
-      <a href="{{ post.url | relative_url }}" class="post-preview row g-0 flex-md-row-reverse">
-        {% assign card_body_col = '12' %}
-
-        {% if post.image %}
-          {% assign src = post.image.path | default: post.image %}
-
-          {% if post.media_subpath %}
-            {% unless src contains '://' %}
-              {% assign src = post.media_subpath
-                | append: '/'
-                | append: src
-                | replace: '///', '/'
-                | replace: '//', '/'
-              %}
-            {% endunless %}
-          {% endif %}
-
-          {% if post.image.lqip %}
-            {% assign lqip = post.image.lqip %}
-
-            {% if post.media_subpath %}
-              {% unless lqip contains 'data:' %}
-                {% assign lqip = post.media_subpath
-                  | append: '/'
-                  | append: lqip
-                  | replace: '///', '/'
-                  | replace: '//', '/'
-                %}
-              {% endunless %}
-            {% endif %}
-
-            {% assign lqip_attr = 'lqip="' | append: lqip | append: '"' %}
-          {% endif %}
-
-          {% assign alt = post.image.alt | xml_escape | default: 'Preview Image' %}
-
-          <div class="col-md-5">
-            <img src="{{ src }}" alt="{{ alt }}" {{ lqip_attr }}>
-          </div>
-
-          {% assign card_body_col = '7' %}
-        {% endif %}
-
-        <div class="col-md-{{ card_body_col }}">
-          <div class="card-body d-flex flex-column">
-            <h1 class="card-title my-2 mt-md-0">{{ post.title }}</h1>
-
-            <div class="card-text content mt-0 mb-3">
-              <p>{% include post-summary.html %}</p>
-            </div>
-
-            <div class="post-meta flex-grow-1 d-flex align-items-end">
-              <div class="me-auto">
-                <i class="far fa-calendar fa-fw me-1"></i>
-                {% include datetime.html date=post.date lang=lang %}
-
-                {% if post.categories.size > 0 %}
-                  <i class="far fa-folder-open fa-fw me-1"></i>
-                  <span class="categories">
-                    {% for category in post.categories %}
-                      {{ category }}
-                      {%- unless forloop.last -%},{%- endunless -%}
-                    {% endfor %}
-                  </span>
-                {% endif %}
-              </div>
-
-              {% if post.pin %}
-                <div class="pin ms-1">
-                  <i class="fas fa-thumbtack fa-fw"></i>
-                  <span>{{ site.data.locales[lang].post.pin_prompt }}</span>
-                </div>
-              {% endif %}
-            </div>
-          </div>
-        </div>
-      </a>
-    </article>
+<h2 class="ab-section-title">最新动态</h2>
+<ul class="home-news">
+  {% for item in site.data.news %}
+    <li class="home-news-item">
+      <span class="home-news-date">{{ item.date }}</span>
+      <div class="home-news-text">{{ item.html }}</div>
+    </li>
   {% endfor %}
-</div>
+</ul>
