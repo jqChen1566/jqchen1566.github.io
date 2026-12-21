@@ -8,6 +8,7 @@ date: 2026-07-04 20:00:00 +0800
 categories: [Misc]
 tags: [blog, introduction]
 pin: true
+hidden: true
 ---
 
 ## 建站初衷

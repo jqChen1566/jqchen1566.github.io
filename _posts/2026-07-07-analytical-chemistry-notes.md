@@ -8,6 +8,7 @@ date: 2026-07-07 12:00:00 +0800
 categories: [Coursework, Notes]
 tags: [notes, analytical-chemistry, university-course, markdown, exam-review]
 math: true
+hidden: true
 ---
 
 ## 项目简介

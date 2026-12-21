@@ -7,6 +7,7 @@ author: 陈建棋
 date: 2026-07-03 23:50:38 +0800
 categories: [Projects, Game]
 tags: [power-simulator, game-guide, strategy, card-game]
+hidden: true
 ---
 
 ## 项目简介

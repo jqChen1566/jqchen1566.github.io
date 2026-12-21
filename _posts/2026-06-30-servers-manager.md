@@ -7,6 +7,7 @@ author: 陈建棋
 date: 2026-06-30 18:59:30 +0800
 categories: [Projects, DevOps]
 tags: [python, flask, ssh, server-monitoring, dashboard, linux]
+hidden: true
 ---
 
 ## 项目简介
