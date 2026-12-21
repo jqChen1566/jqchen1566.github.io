@@ -1,0 +1,13 @@
+---
+layout: default
+---
+
+{% include lang.html %}
+
+{% assign tab_key = page.title | default: 'publications' | downcase %}
+{% assign page_title = site.data.locales[lang].tabs[tab_key] | default: page.title | default: '论文' %}
+
+<article class="px-1">
+  <h1 class="dynamic-title">{{ page_title }}</h1>
+  {{ content }}
+</article>
