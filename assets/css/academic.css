@@ -767,6 +767,11 @@
   text-align: center;
 }
 
+.pub-figure .img-link {
+  display: block;
+  line-height: 0;
+}
+
 .pub-figure img {
   display: block;
   width: auto;

@@ -20,9 +20,9 @@ order: 2
     <p class="pub-summary">在 90,377 个 tmQM 配合物上比较仅用 SMILES 的键约束图注意力网络与几何感知模型（SchNet、DimeNet++）。仅用 SMILES 的集成模型在 8 项性质上的平均 R<sup>2</sup> 为 0.905，加入 Wiberg 键级后升至 0.912；几何模型的偶极矩预测更强，前线轨道能级差异取决于是否输入总电荷；注意力归因集中于与金属配位的供体原子。</p>
     <p class="pub-doi"><i class="fas fa-link" aria-hidden="true"></i> DOI: <a href="https://doi.org/10.1021/acs.jcim.6c03863" target="_blank" rel="noopener noreferrer">10.1021/acs.jcim.6c03863</a></p>
   </div>
-  <a class="pub-figure" href="https://doi.org/10.1021/acs.jcim.6c03863" target="_blank" rel="noopener noreferrer">
+  <div class="pub-figure">
     <img src="{{ '/assets/img/papers/jcim-6c03863-ga.png' | relative_url }}" alt="Graphical abstract: complementary roles of bond-restricted attention and geometry-aware message passing in transition-metal complex property prediction" loading="lazy">
-  </a>
+  </div>
 </article>
 
 <article class="pub-card">
@@ -36,9 +36,9 @@ order: 2
     <p class="pub-summary">DFT 计算揭示协同 Pd/Co 催化氢膦化中底物自适应的 Pd 活化路径与协同 C–P 键形成：Co 主要控制磷中心构型，Pd 控制碳中心或轴手性。</p>
     <p class="pub-doi"><i class="fas fa-link" aria-hidden="true"></i> DOI: <a href="https://doi.org/10.1039/d6qo01482h" target="_blank" rel="noopener noreferrer">10.1039/d6qo01482h</a></p>
   </div>
-  <a class="pub-figure" href="https://doi.org/10.1039/d6qo01482h" target="_blank" rel="noopener noreferrer">
+  <div class="pub-figure">
     <img src="{{ '/assets/img/papers/d6qo01482h-ga.png' | relative_url }}" alt="Graphical abstract: substrate-adaptive Pd activation and programmable stereocontrol in cooperative Pd/Co-catalyzed hydrophosphinylation of conjugated pi-systems" loading="lazy">
-  </a>
+  </div>
 </article>
 
 <article class="pub-card">
@@ -52,9 +52,9 @@ order: 2
     <p class="pub-summary">DFT 计算表明，四丁基碘化铵（TBAI）通过改变钯物种与质子传递模式实现区域选择性逆转；草酸氢盐辅助的水解过程解释了底物与配体效应。</p>
     <p class="pub-doi"><i class="fas fa-link" aria-hidden="true"></i> DOI: <a href="https://doi.org/10.1039/d6qo01302c" target="_blank" rel="noopener noreferrer">10.1039/d6qo01302c</a></p>
   </div>
-  <a class="pub-figure" href="https://doi.org/10.1039/d6qo01302c" target="_blank" rel="noopener noreferrer">
+  <div class="pub-figure">
     <img src="{{ '/assets/img/papers/d6qo01302c-ga.png' | relative_url }}" alt="Graphical abstract: mechanistic origin of TBAI-controlled regioselectivity reversal in palladium-catalyzed hydrocarboxylation of terminal aryl alkynes with oxalic acid" loading="lazy">
-  </a>
+  </div>
 </article>
 
 <h2 class="ab-section-title">预印本</h2>
