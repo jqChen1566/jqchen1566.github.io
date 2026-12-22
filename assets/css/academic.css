@@ -1,4 +1,8 @@
 :root {
+  --ac-font-serif: 'Source Han Serif SC', 'Noto Serif SC', 'Noto Serif CJK SC',
+    'Songti SC', 'STSong', Georgia, 'Times New Roman', 'SimSun', serif;
+  --bs-font-sans-serif: var(--ac-font-serif);
+  --bs-body-font-family: var(--ac-font-serif);
   --ac-accent: #0f766e;
   --ac-accent-strong: #0b5f59;
   --ac-accent-soft: rgba(15, 118, 110, 0.10);
@@ -1728,4 +1732,41 @@ a.proj-chip:hover {
 
 #main-wrapper .dash {
   border-bottom: 2px dotted var(--ac-accent-line);
+}
+
+body,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.h1,
+.h2,
+.h3,
+.h4,
+.h5,
+.h6,
+.btn,
+button,
+input,
+select,
+textarea,
+.nav-link,
+.site-title,
+.site-subtitle,
+.card-title,
+.post-title,
+.dynamic-title,
+.post-desc,
+.panel-heading,
+.post-tag,
+.tag,
+.tag span,
+.modal-content,
+.toast,
+.popup,
+#search-results,
+#search-hints {
+  font-family: var(--ac-font-serif) !important;
 }
