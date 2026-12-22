@@ -1,1 +1,38 @@
 <link rel="stylesheet" href="{{ '/assets/css/academic.css' | relative_url }}?v={{ site.time | date: '%Y%m%d%H%M' }}">
+{% if page.url == '/' or page.url == '/en/' %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Jianqi Chen",
+  "alternateName": "陈建棋",
+  "url": "https://jqchen1566.github.io/",
+  "image": "https://jqchen1566.github.io/assets/img/avatar.jpg",
+  "jobTitle": "Undergraduate Student",
+  "affiliation": {
+    "@type": "CollegeOrUniversity",
+    "name": "Jinan University",
+    "department": {
+      "@type": "Organization",
+      "name": "College of Chemistry and Materials Science"
+    }
+  },
+  "email": "mailto:chen_jianqi1566@163.com",
+  "sameAs": [
+    "https://orcid.org/0009-0007-4731-6044",
+    "https://github.com/jqChen1566",
+    "https://github.com/jqChen1566/jqChen1566"
+  ],
+  "knowsAbout": [
+    "Relativistic quantum chemistry",
+    "Lanthanides",
+    "Actinides",
+    "Heavy elements",
+    "Multireference methods",
+    "Cheminformatics",
+    "Machine-learned potentials",
+    "Transition-metal catalysis"
+  ]
+}
+</script>
+{% endif %}

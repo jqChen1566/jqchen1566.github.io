@@ -1,0 +1,69 @@
+---
+layout: default
+---
+
+{% include lang.html %}
+
+{% include academic-hero.html %}
+
+<h2 class="ab-section-title">Welcome</h2>
+<section class="home-about">
+  <p>I am Jianqi Chen, an undergraduate in chemistry at Jinan University (Class of 2025) working with Prof. Juan Li. My research centres on heavy-element systems: I develop differentiable multireference and relativistic electronic-structure methods, study the electronic structure and spectroscopic properties of lanthanide and actinide complexes, and build machine-learning models for metal-complex properties. I also use density functional theory to elucidate mechanisms and selectivity in transition-metal catalysis.</p>
+  <p>I currently lead a Guangdong provincial undergraduate innovation project, participate in a second provincial project, and maintain several open-source computational chemistry tools on GitHub.</p>
+  <div class="home-about-links">
+    <a href="{{ '/en/research/' | relative_url }}"><i class="fas fa-atom" aria-hidden="true"></i>Research</a>
+    <a href="{{ '/en/publications/' | relative_url }}"><i class="fas fa-book-open" aria-hidden="true"></i>Publications</a>
+    <a href="{{ '/projects/' | relative_url }}"><i class="fas fa-code" aria-hidden="true"></i>Projects</a>
+    <a href="{{ '/en/about/' | relative_url }}"><i class="fas fa-user" aria-hidden="true"></i>About</a>
+  </div>
+</section>
+
+<h2 class="ab-section-title">Research highlights</h2>
+<div class="home-highlights">
+  <article class="home-highlight">
+    <div class="home-highlight-head">
+      <span class="home-highlight-icon"><i class="fas fa-atom" aria-hidden="true"></i></span>
+      <h3>Heavy-element quantum chemistry</h3>
+    </div>
+    <p>Differentiable multireference and relativistic electronic-structure methods for frontier orbitals, spin–orbit coupling, and spectroscopy of lanthanide and actinide complexes.</p>
+    <div class="home-highlight-links">
+      <a href="https://doi.org/10.26434/chemrxiv.15007502/v2" target="_blank" rel="noopener noreferrer">ChemRxiv preprint</a>
+      <a href="https://github.com/jqChen1566/kramers-select" target="_blank" rel="noopener noreferrer">kramers-select</a>
+      <a href="https://github.com/jqChen1566/cppgrad" target="_blank" rel="noopener noreferrer">cppgrad</a>
+    </div>
+  </article>
+  <article class="home-highlight">
+    <div class="home-highlight-head">
+      <span class="home-highlight-icon"><i class="fas fa-diagram-project" aria-hidden="true"></i></span>
+      <h3>Cheminformatics</h3>
+    </div>
+    <p>Comparing bond-restricted attention with geometry-aware message passing, and building graph neural networks, machine-learned potentials, and reaction-network visualisation for metal complexes.</p>
+    <div class="home-highlight-links">
+      <a href="https://doi.org/10.1021/acs.jcim.6c03863" target="_blank" rel="noopener noreferrer">J. Chem. Inf. Model.</a>
+      <a href="https://github.com/jqChen1566/metal-complex-learnability" target="_blank" rel="noopener noreferrer">metal-complex-learnability</a>
+      <a href="https://github.com/jqChen1566/jnu-scout" target="_blank" rel="noopener noreferrer">JNUScout</a>
+    </div>
+  </article>
+  <article class="home-highlight">
+    <div class="home-highlight-head">
+      <span class="home-highlight-icon"><i class="fas fa-flask" aria-hidden="true"></i></span>
+      <h3>Transition-metal catalysis</h3>
+    </div>
+    <p>DFT studies of the mechanisms and selectivity origins in cooperative Pd/Co hydrophosphinylation and TBAI-controlled palladium-catalysed hydrocarboxylation.</p>
+    <div class="home-highlight-links">
+      <a href="https://doi.org/10.1039/d6qo01482h" target="_blank" rel="noopener noreferrer">Org. Chem. Front. 2027</a>
+      <a href="https://doi.org/10.1039/d6qo01302c" target="_blank" rel="noopener noreferrer">Org. Chem. Front. 2026</a>
+    </div>
+  </article>
+</div>
+<p class="home-more"><a href="{{ '/en/research/' | relative_url }}">View all research <i class="fas fa-arrow-right fa-xs" aria-hidden="true"></i></a></p>
+
+<h2 class="ab-section-title">Latest news</h2>
+<ul class="home-news">
+  {% for item in site.data.news_en %}
+    <li class="home-news-item">
+      <span class="home-news-date">{{ item.date }}</span>
+      <div class="home-news-text">{{ item.html }}</div>
+    </li>
+  {% endfor %}
+</ul>

@@ -1,0 +1,30 @@
+{% if page.lang == 'en' %}
+<section id="ac-quicklinks">
+  <h2 class="panel-heading">Quick links</h2>
+  <ul class="ac-quicklink-list">
+    <li><a href="{{ '/en/publications/' | relative_url }}"><i class="fas fa-book-open fa-fw" aria-hidden="true"></i>Publications</a></li>
+    <li><a href="{{ '/en/research/' | relative_url }}"><i class="fas fa-atom fa-fw" aria-hidden="true"></i>Research</a></li>
+    <li><a href="https://orcid.org/0009-0007-4731-6044" target="_blank" rel="noopener noreferrer"><i class="fab fa-orcid fa-fw" aria-hidden="true"></i>ORCID</a></li>
+    <li><a href="mailto:chen_jianqi1566@163.com"><i class="fas fa-envelope fa-fw" aria-hidden="true"></i>Email</a></li>
+  </ul>
+  <h2 class="panel-heading ac-keywords-title">Research keywords</h2>
+  <div class="ac-keywords">
+    <span>Lanthanides</span><span>Actinides</span><span>Heavy elements</span><span>Relativistic quantum chemistry</span><span>Cheminformatics</span><span>ML potentials</span><span>Transition-metal catalysis</span>
+  </div>
+</section>
+{% else %}
+<section id="ac-quicklinks">
+  <h2 class="panel-heading">快速链接</h2>
+  <ul class="ac-quicklink-list">
+    <li><a href="{{ '/publications/' | relative_url }}"><i class="fas fa-book-open fa-fw" aria-hidden="true"></i>论文</a></li>
+    <li><a href="{{ '/research/' | relative_url }}"><i class="fas fa-atom fa-fw" aria-hidden="true"></i>研究</a></li>
+    <li><a href="{{ '/projects/' | relative_url }}"><i class="fas fa-code fa-fw" aria-hidden="true"></i>项目</a></li>
+    <li><a href="https://orcid.org/0009-0007-4731-6044" target="_blank" rel="noopener noreferrer"><i class="fab fa-orcid fa-fw" aria-hidden="true"></i>ORCID</a></li>
+    <li><a href="mailto:chen_jianqi1566@163.com"><i class="fas fa-envelope fa-fw" aria-hidden="true"></i>Email</a></li>
+  </ul>
+  <h2 class="panel-heading ac-keywords-title">研究关键词</h2>
+  <div class="ac-keywords">
+    <span>镧系与锕系</span><span>重元素</span><span>相对论量子化学</span><span>化学信息学</span><span>机器学习势</span><span>过渡金属催化</span>
+  </div>
+</section>
+{% endif %}

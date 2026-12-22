@@ -2,7 +2,7 @@
 
 <aside aria-label="Sidebar" id="sidebar" class="d-flex flex-column align-items-end">
   <header class="profile-wrapper">
-    <a href="{{ '/' | relative_url }}" id="avatar" class="rounded-circle">
+    <a href="{% if page.lang == 'en' %}{{ '/en/' | relative_url }}{% else %}{{ '/' | relative_url }}{% endif %}" id="avatar" class="rounded-circle">
       {%- if site.avatar != empty and site.avatar -%}
         {%- capture avatar_url -%}
           {% include media-url.html src=site.avatar %}
@@ -11,35 +11,88 @@
       {%- endif -%}
     </a>
 
-    <a class="site-title d-block" href="{{ '/' | relative_url }}">{{ site.title }}</a>
-    <p class="site-subtitle fst-italic mb-0">{{ site.tagline }}</p>
+    {% if page.lang == 'en' %}
+      <a class="site-title d-block" href="{{ '/en/' | relative_url }}">Jianqi Chen</a>
+      <p class="site-subtitle fst-italic mb-0">Undergraduate · Computational Chemistry &amp; Cheminformatics</p>
+    {% else %}
+      <a class="site-title d-block" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+      <p class="site-subtitle fst-italic mb-0">{{ site.tagline }}</p>
+    {% endif %}
   </header>
   <!-- .profile-wrapper -->
 
-  <nav class="flex-column flex-grow-1 w-100 ps-0">
-    <ul class="nav">
-      <!-- home -->
-      <li class="nav-item{% if page.layout == 'home' %}{{ " active" }}{% endif %}">
-        <a href="{{ '/' | relative_url }}" class="nav-link">
-          <i class="fa-fw fas fa-home"></i>
-          <span>{{ site.data.locales[include.lang].tabs.home | upcase }}</span>
-        </a>
-      </li>
-      <!-- the real tabs -->
-      {% for tab in site.tabs %}
-        {% if tab.nav == false %}{% continue %}{% endif %}
-        <li class="nav-item{% if tab.url == page.url %}{{ " active" }}{% endif %}">
-          <a href="{{ tab.url | relative_url }}" class="nav-link">
-            <i class="fa-fw {{ tab.icon }}"></i>
-            {% capture tab_name %}{{ tab.url | split: '/' }}{% endcapture %}
-
-            <span>{{ site.data.locales[include.lang].tabs.[tab_name] | default: tab.title | upcase }}</span>
+  {% if page.lang == 'en' %}
+    <nav class="flex-column flex-grow-1 w-100 ps-0">
+      <ul class="nav">
+        <li class="nav-item{% if page.url == '/en/' %} active{% endif %}">
+          <a href="{{ '/en/' | relative_url }}" class="nav-link"><i class="fa-fw fas fa-home"></i><span>HOME</span></a>
+        </li>
+        <li class="nav-item{% if page.url == '/en/about/' %} active{% endif %}">
+          <a href="{{ '/en/about/' | relative_url }}" class="nav-link"><i class="fa-fw fas fa-user"></i><span>ABOUT</span></a>
+        </li>
+        <li class="nav-item{% if page.url == '/en/research/' %} active{% endif %}">
+          <a href="{{ '/en/research/' | relative_url }}" class="nav-link"><i class="fa-fw fas fa-atom"></i><span>RESEARCH</span></a>
+        </li>
+        <li class="nav-item{% if page.url == '/en/publications/' %} active{% endif %}">
+          <a href="{{ '/en/publications/' | relative_url }}" class="nav-link"><i class="fa-fw fas fa-book-open"></i><span>PUBLICATIONS</span></a>
+        </li>
+        <li class="nav-item{% if page.url == '/projects/' %} active{% endif %}">
+          <a href="{{ '/projects/' | relative_url }}" class="nav-link"><i class="fa-fw fas fa-code"></i><span>PROJECTS</span></a>
+        </li>
+        <li class="nav-item{% if page.url == '/blog/' %} active{% endif %}">
+          <a href="{{ '/blog/' | relative_url }}" class="nav-link"><i class="fa-fw fas fa-pen-nib"></i><span>BLOG</span></a>
+        </li>
+        <li class="nav-item{% if page.url == '/contact/' %} active{% endif %}">
+          <a href="{{ '/contact/' | relative_url }}" class="nav-link"><i class="fa-fw fas fa-envelope"></i><span>CONTACT</span></a>
+        </li>
+      </ul>
+    </nav>
+  {% else %}
+    <nav class="flex-column flex-grow-1 w-100 ps-0">
+      <ul class="nav">
+        <!-- home -->
+        <li class="nav-item{% if page.layout == 'home' %}{{ " active" }}{% endif %}">
+          <a href="{{ '/' | relative_url }}" class="nav-link">
+            <i class="fa-fw fas fa-home"></i>
+            <span>{{ site.data.locales[include.lang].tabs.home | upcase }}</span>
           </a>
         </li>
-        <!-- .nav-item -->
-      {% endfor %}
-    </ul>
-  </nav>
+        <!-- the real tabs -->
+        {% for tab in site.tabs %}
+          {% if tab.nav == false %}{% continue %}{% endif %}
+          <li class="nav-item{% if tab.url == page.url %}{{ " active" }}{% endif %}">
+            <a href="{{ tab.url | relative_url }}" class="nav-link">
+              <i class="fa-fw {{ tab.icon }}"></i>
+              {% capture tab_name %}{{ tab.url | split: '/' }}{% endcapture %}
+
+              <span>{{ site.data.locales[include.lang].tabs.[tab_name] | default: tab.title | upcase }}</span>
+            </a>
+          </li>
+          <!-- .nav-item -->
+        {% endfor %}
+      </ul>
+    </nav>
+  {% endif %}
+
+  {% if page.lang == 'en' %}
+    {% case page.url %}
+      {% when '/en/' %}{% assign lang_switch_url = '/' %}
+      {% when '/en/about/' %}{% assign lang_switch_url = '/about/' %}
+      {% when '/en/research/' %}{% assign lang_switch_url = '/research/' %}
+      {% when '/en/publications/' %}{% assign lang_switch_url = '/publications/' %}
+      {% else %}{% assign lang_switch_url = '/' %}
+    {% endcase %}
+    <a class="ac-lang-switch" href="{{ lang_switch_url | relative_url }}"><i class="fas fa-language" aria-hidden="true"></i>中文</a>
+  {% else %}
+    {% case page.url %}
+      {% when '/' %}{% assign lang_switch_url = '/en/' %}
+      {% when '/about/' %}{% assign lang_switch_url = '/en/about/' %}
+      {% when '/research/' %}{% assign lang_switch_url = '/en/research/' %}
+      {% when '/publications/' %}{% assign lang_switch_url = '/en/publications/' %}
+      {% else %}{% assign lang_switch_url = '/en/' %}
+    {% endcase %}
+    <a class="ac-lang-switch" href="{{ lang_switch_url | relative_url }}"><i class="fas fa-language" aria-hidden="true"></i>English</a>
+  {% endif %}
 
   <div class="sidebar-bottom d-flex flex-wrap align-items-center w-100">
     {% unless site.theme_mode == 'light' or site.theme_mode == 'dark' %}

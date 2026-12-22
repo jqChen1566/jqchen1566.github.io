@@ -1,0 +1,23 @@
+---
+layout: default
+permalink: /404.html
+sitemap: false
+---
+
+{% include lang.html %}
+
+<article class="px-1">
+  <section class="notfound">
+    <p class="notfound-code">404</p>
+    <h1 class="notfound-title">页面未找到</h1>
+    <p class="notfound-en">Page not found</p>
+    <p class="notfound-text">这个地址没有对应页面，可能已经移动或输入有误。</p>
+    <div class="notfound-links">
+      <a class="ac-btn ac-btn-primary" href="{{ '/' | relative_url }}"><i class="fas fa-home" aria-hidden="true"></i>返回首页</a>
+      <a class="ac-btn" href="{{ '/research/' | relative_url }}"><i class="fas fa-atom" aria-hidden="true"></i>研究</a>
+      <a class="ac-btn" href="{{ '/publications/' | relative_url }}"><i class="fas fa-book-open" aria-hidden="true"></i>论文</a>
+      <a class="ac-btn" href="{{ '/projects/' | relative_url }}"><i class="fas fa-code" aria-hidden="true"></i>项目</a>
+      <a class="ac-btn" href="{{ '/blog/' | relative_url }}"><i class="fas fa-pen-nib" aria-hidden="true"></i>博客</a>
+    </div>
+  </section>
+</article>

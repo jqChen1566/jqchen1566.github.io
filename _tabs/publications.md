@@ -21,7 +21,7 @@ order: 3
     <p class="pub-doi"><i class="fas fa-link" aria-hidden="true"></i> DOI: <a href="https://doi.org/10.1021/acs.jcim.6c03863" target="_blank" rel="noopener noreferrer">10.1021/acs.jcim.6c03863</a></p>
   </div>
   <div class="pub-figure">
-    <img src="{{ '/assets/img/papers/jcim-6c03863-ga.png' | relative_url }}" alt="Graphical abstract: complementary roles of bond-restricted attention and geometry-aware message passing in transition-metal complex property prediction" loading="lazy">
+    <img src="{{ '/assets/img/papers/jcim-6c03863-ga.webp' | relative_url }}" width="520" height="277" alt="Graphical abstract: complementary roles of bond-restricted attention and geometry-aware message passing in transition-metal complex property prediction" loading="lazy">
   </div>
 </article>
 
@@ -37,7 +37,7 @@ order: 3
     <p class="pub-doi"><i class="fas fa-link" aria-hidden="true"></i> DOI: <a href="https://doi.org/10.1039/d6qo01482h" target="_blank" rel="noopener noreferrer">10.1039/d6qo01482h</a></p>
   </div>
   <div class="pub-figure">
-    <img src="{{ '/assets/img/papers/d6qo01482h-ga.png' | relative_url }}" alt="Graphical abstract: substrate-adaptive Pd activation and programmable stereocontrol in cooperative Pd/Co-catalyzed hydrophosphinylation of conjugated pi-systems" loading="lazy">
+    <img src="{{ '/assets/img/papers/d6qo01482h-ga.webp' | relative_url }}" width="1280" height="624" alt="Graphical abstract: substrate-adaptive Pd activation and programmable stereocontrol in cooperative Pd/Co-catalyzed hydrophosphinylation of conjugated pi-systems" loading="lazy">
   </div>
 </article>
 
@@ -53,7 +53,7 @@ order: 3
     <p class="pub-doi"><i class="fas fa-link" aria-hidden="true"></i> DOI: <a href="https://doi.org/10.1039/d6qo01302c" target="_blank" rel="noopener noreferrer">10.1039/d6qo01302c</a></p>
   </div>
   <div class="pub-figure">
-    <img src="{{ '/assets/img/papers/d6qo01302c-ga.png' | relative_url }}" alt="Graphical abstract: mechanistic origin of TBAI-controlled regioselectivity reversal in palladium-catalyzed hydrocarboxylation of terminal aryl alkynes with oxalic acid" loading="lazy">
+    <img src="{{ '/assets/img/papers/d6qo01302c-ga.webp' | relative_url }}" width="1280" height="631" alt="Graphical abstract: mechanistic origin of TBAI-controlled regioselectivity reversal in palladium-catalyzed hydrocarboxylation of terminal aryl alkynes with oxalic acid" loading="lazy">
   </div>
 </article>
 
