@@ -5,7 +5,7 @@ icon: fas fa-code
 order: 4
 ---
 
-<p class="page-lead">科研项目、开源计算化学工具与课程笔记。开源工具为本人创建并维护的仓库。</p>
+<p class="page-lead">科研项目、开源计算化学工具与课程笔记。开源工具为本人创建并维护的仓库；项目团队见 <a href="{{ '/team/' | relative_url }}">项目组</a>。</p>
 
 <h2 class="ab-section-title">科研项目</h2>
 <div class="ab-grid ab-grid-2">

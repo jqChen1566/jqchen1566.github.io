@@ -1770,3 +1770,107 @@ textarea,
 #search-hints {
   font-family: var(--ac-font-serif) !important;
 }
+
+.team-list {
+  display: grid;
+  gap: 1.15rem;
+  margin-bottom: 0.4rem;
+}
+
+.team-project {
+  background: var(--card-bg);
+  border: 1px solid var(--ac-hero-border);
+  border-radius: 16px;
+  padding: 1.3rem 1.4rem;
+}
+
+.team-project h3 {
+  font-size: 1.05rem;
+  line-height: 1.5;
+  font-weight: 700;
+  color: var(--ac-ink);
+  margin: 0.55rem 0 0.45rem;
+}
+
+.team-desc {
+  color: var(--ac-muted);
+  font-size: 0.9rem;
+  line-height: 1.75;
+  margin: 0 0 0.95rem;
+}
+
+.team-note {
+  color: var(--ac-muted);
+  font-size: 0.82rem;
+  line-height: 1.65;
+  margin: 0.75rem 0 0;
+}
+
+.team-members {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.6rem;
+}
+
+.team-member {
+  display: flex;
+  gap: 0.7rem;
+  align-items: flex-start;
+  padding: 0.75rem 0.8rem;
+  border-radius: 12px;
+  border: 1px solid var(--ac-hero-border);
+  background: var(--ac-hero-a);
+}
+
+.team-avatar {
+  flex: 0 0 auto;
+  width: 2.1rem;
+  height: 2.1rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: var(--ac-accent-soft);
+  color: var(--ac-accent);
+  border: 1px solid var(--ac-accent-line);
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.team-member-name {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--ac-ink);
+  line-height: 1.5;
+}
+
+.team-member-role {
+  display: inline-block;
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: var(--ac-accent);
+  background: var(--ac-accent-soft);
+  border: 1px solid var(--ac-accent-line);
+  border-radius: 999px;
+  padding: 0.05rem 0.5rem;
+  margin-left: 0.4rem;
+  vertical-align: 0.1em;
+}
+
+.team-member-meta {
+  display: block;
+  color: var(--ac-muted);
+  font-size: 0.8rem;
+  line-height: 1.55;
+  margin-top: 0.1rem;
+}
+
+@media (max-width: 767.98px) {
+  .team-members {
+    grid-template-columns: 1fr;
+  }
+
+  .team-project {
+    padding: 1.1rem 1.15rem;
+  }
+}

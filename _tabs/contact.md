@@ -2,7 +2,7 @@
 layout: contact
 title: 联系
 icon: fas fa-envelope
-order: 6
+order: 7
 ---
 
 <p class="page-lead">欢迎就计算化学、化学信息学与开源工具相关的问题交流。</p>
