@@ -71,7 +71,20 @@ order: 5
     </div>
     <h3>质子陶瓷电池高熵氧电极/电解质界面强化机理的研究及深度学习寿命评测</h3>
     <p class="team-desc">负责密度泛函理论计算与机器学习训练。</p>
+    <div class="team-advisor">
+      <span class="team-advisor-label">指导老师</span>
+      <div class="team-advisor-info">
+        <strong>陈登洁</strong>（暨南大学）
+      </div>
+    </div>
     <div class="team-members">
+      <div class="team-member">
+        <span class="team-avatar">张</span>
+        <div>
+          <div class="team-member-name">张赖榆<span class="team-member-role">项目负责人</span></div>
+          <span class="team-member-meta">暨南大学 2025 级化学</span>
+        </div>
+      </div>
       <div class="team-member">
         <span class="team-avatar">陈</span>
         <div>
@@ -79,8 +92,13 @@ order: 5
           <span class="team-member-meta">暨南大学 2025 级化学 · 负责 DFT 计算与机器学习训练</span>
         </div>
       </div>
+      <div class="team-member">
+        <span class="team-avatar">张</span>
+        <div>
+          <div class="team-member-name">张元昊<span class="team-member-role">项目成员</span></div>
+        </div>
+      </div>
     </div>
-    <p class="team-note">其他团队成员信息待补充。</p>
   </article>
 </div>
 
