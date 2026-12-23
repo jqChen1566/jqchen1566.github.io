@@ -39,14 +39,14 @@
         <li class="nav-item{% if page.url == '/projects/' %} active{% endif %}">
           <a href="{{ '/projects/' | relative_url }}" class="nav-link"><i class="fa-fw fas fa-code"></i><span>PROJECTS</span></a>
         </li>
-        <li class="nav-item{% if page.url == '/team/' %} active{% endif %}">
-          <a href="{{ '/team/' | relative_url }}" class="nav-link"><i class="fa-fw fas fa-users"></i><span>TEAM</span></a>
+        <li class="nav-item{% if page.url == '/en/team/' %} active{% endif %}">
+          <a href="{{ '/en/team/' | relative_url }}" class="nav-link"><i class="fa-fw fas fa-users"></i><span>TEAM</span></a>
         </li>
         <li class="nav-item{% if page.url == '/blog/' %} active{% endif %}">
           <a href="{{ '/blog/' | relative_url }}" class="nav-link"><i class="fa-fw fas fa-pen-nib"></i><span>BLOG</span></a>
         </li>
-        <li class="nav-item{% if page.url == '/contact/' %} active{% endif %}">
-          <a href="{{ '/contact/' | relative_url }}" class="nav-link"><i class="fa-fw fas fa-envelope"></i><span>CONTACT</span></a>
+        <li class="nav-item{% if page.url == '/en/contact/' %} active{% endif %}">
+          <a href="{{ '/en/contact/' | relative_url }}" class="nav-link"><i class="fa-fw fas fa-envelope"></i><span>CONTACT</span></a>
         </li>
       </ul>
     </nav>
@@ -83,6 +83,8 @@
       {% when '/en/about/' %}{% assign lang_switch_url = '/about/' %}
       {% when '/en/research/' %}{% assign lang_switch_url = '/research/' %}
       {% when '/en/publications/' %}{% assign lang_switch_url = '/publications/' %}
+      {% when '/en/team/' %}{% assign lang_switch_url = '/team/' %}
+      {% when '/en/contact/' %}{% assign lang_switch_url = '/contact/' %}
       {% else %}{% assign lang_switch_url = '/' %}
     {% endcase %}
     <a class="ac-lang-switch" href="{{ lang_switch_url | relative_url }}"><i class="fas fa-language" aria-hidden="true"></i>中文</a>
@@ -92,6 +94,8 @@
       {% when '/about/' %}{% assign lang_switch_url = '/en/about/' %}
       {% when '/research/' %}{% assign lang_switch_url = '/en/research/' %}
       {% when '/publications/' %}{% assign lang_switch_url = '/en/publications/' %}
+      {% when '/team/' %}{% assign lang_switch_url = '/en/team/' %}
+      {% when '/contact/' %}{% assign lang_switch_url = '/en/contact/' %}
       {% else %}{% assign lang_switch_url = '/en/' %}
     {% endcase %}
     <a class="ac-lang-switch" href="{{ lang_switch_url | relative_url }}"><i class="fas fa-language" aria-hidden="true"></i>English</a>
