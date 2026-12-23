@@ -1,4 +1,5 @@
 :root[data-site-theme="win98"] {
+  font-size: 13px;
   --ac-font-serif: "MS Sans Serif", "Microsoft Sans Serif", Tahoma, "SimSun", "宋体", sans-serif;
   --bs-font-sans-serif: var(--ac-font-serif);
   --bs-body-font-family: var(--ac-font-serif);
@@ -751,4 +752,182 @@
 
 :root[data-site-theme="win98"] .home-more a {
   color: #000080 !important;
+}
+
+/* Win98 typography: compact bitmap-era sizes and lighter UI weights */
+:root[data-site-theme="win98"] .ac-name {
+  font-size: 1.65rem !important;
+  line-height: 1.2;
+  letter-spacing: 0;
+}
+
+:root[data-site-theme="win98"] .ac-name-en {
+  font-size: 0.72em !important;
+  font-weight: 400 !important;
+  vertical-align: 0.15em;
+}
+
+:root[data-site-theme="win98"] .ac-kicker {
+  font-size: 0.78rem !important;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  margin-bottom: 0.55rem;
+}
+
+:root[data-site-theme="win98"] .ac-affil {
+  font-size: 0.86rem !important;
+  margin-bottom: 0.7rem;
+}
+
+:root[data-site-theme="win98"] .ab-bio,
+:root[data-site-theme="win98"] .page-lead,
+:root[data-site-theme="win98"] .pub-intro {
+  font-size: 0.88rem !important;
+  line-height: 1.7;
+}
+
+:root[data-site-theme="win98"] .ab-section-title {
+  font-size: 1.12rem !important;
+  margin: 1.5rem 0 0.75rem;
+}
+
+:root[data-site-theme="win98"] .ac-hero::before {
+  font-size: 0.92rem;
+  height: 1.8rem;
+  line-height: 1.8rem;
+}
+
+:root[data-site-theme="win98"] .ac-hero {
+  padding-top: 2.75rem !important;
+}
+
+:root[data-site-theme="win98"] .home-about p,
+:root[data-site-theme="win98"] .home-highlight p,
+:root[data-site-theme="win98"] .home-news-text,
+:root[data-site-theme="win98"] .res-desc,
+:root[data-site-theme="win98"] .ab-direction p,
+:root[data-site-theme="win98"] .ab-project p,
+:root[data-site-theme="win98"] .team-desc,
+:root[data-site-theme="win98"] .pub-summary {
+  font-size: 0.88rem !important;
+  line-height: 1.7;
+}
+
+:root[data-site-theme="win98"] #sidebar .nav-link {
+  font-size: 0.9rem;
+  font-weight: 400;
+}
+
+:root[data-site-theme="win98"] #sidebar .nav-item.active .nav-link {
+  font-weight: 700;
+}
+
+:root[data-site-theme="win98"] #sidebar .site-title {
+  font-size: 0.92rem;
+}
+
+:root[data-site-theme="win98"] #sidebar .site-subtitle {
+  font-size: 0.8rem;
+  font-weight: 400;
+}
+
+:root[data-site-theme="win98"] #sidebar .ac-theme-btn,
+:root[data-site-theme="win98"] #sidebar .ac-lang-switch {
+  font-size: 0.78rem !important;
+  font-weight: 400 !important;
+}
+
+:root[data-site-theme="win98"] .ac-btn,
+:root[data-site-theme="win98"] .home-about-links a,
+:root[data-site-theme="win98"] .home-highlight-links a,
+:root[data-site-theme="win98"] .blog-links a,
+:root[data-site-theme="win98"] a.proj-chip {
+  font-size: 0.82rem !important;
+  font-weight: 400 !important;
+  padding: 0.32rem 0.75rem !important;
+}
+
+:root[data-site-theme="win98"] .ac-focus li,
+:root[data-site-theme="win98"] .ab-tag,
+:root[data-site-theme="win98"] .ab-chip,
+:root[data-site-theme="win98"] .pub-venue,
+:root[data-site-theme="win98"] .pub-venue-preprint,
+:root[data-site-theme="win98"] .team-member-role,
+:root[data-site-theme="win98"] .team-advisor-label,
+:root[data-site-theme="win98"] .home-news-date,
+:root[data-site-theme="win98"] .ab-year {
+  font-size: 0.8rem !important;
+  font-weight: 400 !important;
+}
+
+:root[data-site-theme="win98"] .pub-year {
+  font-size: 0.82rem !important;
+  font-weight: 400 !important;
+}
+
+:root[data-site-theme="win98"] .home-highlight h3,
+:root[data-site-theme="win98"] .ab-card-title,
+:root[data-site-theme="win98"] .ab-direction-head h3,
+:root[data-site-theme="win98"] .ab-project h3,
+:root[data-site-theme="win98"] .team-project h3,
+:root[data-site-theme="win98"] .res-head h2 {
+  font-size: 0.96rem !important;
+  font-weight: 700;
+}
+
+:root[data-site-theme="win98"] .pub-title {
+  font-size: 1rem !important;
+  font-weight: 700;
+  line-height: 1.45;
+}
+
+:root[data-site-theme="win98"] .pub-authors,
+:root[data-site-theme="win98"] .pub-note,
+:root[data-site-theme="win98"] .pub-doi,
+:root[data-site-theme="win98"] .team-member-name,
+:root[data-site-theme="win98"] .team-member-meta,
+:root[data-site-theme="win98"] .team-advisor-info {
+  font-size: 0.84rem !important;
+}
+
+:root[data-site-theme="win98"] .team-member-name,
+:root[data-site-theme="win98"] .team-advisor-info strong {
+  font-weight: 700;
+}
+
+:root[data-site-theme="win98"] .team-advisor-info span {
+  font-size: 0.8rem !important;
+}
+
+:root[data-site-theme="win98"] .ab-honors li {
+  font-size: 0.88rem !important;
+}
+
+:root[data-site-theme="win98"] .ab-contact-label {
+  font-size: 0.76rem !important;
+}
+
+:root[data-site-theme="win98"] .ab-contact-value {
+  font-size: 0.84rem !important;
+  font-weight: 400 !important;
+}
+
+:root[data-site-theme="win98"] #tail-wrapper footer {
+  font-size: 0.78rem !important;
+}
+
+:root[data-site-theme="win98"] .ac-credit {
+  font-size: 0.78rem !important;
+}
+
+:root[data-site-theme="win98"] .notfound-code {
+  font-size: 3.6rem !important;
+}
+
+:root[data-site-theme="win98"] .notfound-title {
+  font-size: 1.25rem !important;
+}
+
+:root[data-site-theme="win98"] .rmap {
+  font-size: 12px;
 }
