@@ -1,0 +1,31 @@
+<script>
+  (function () {
+    var KEY = 'jqchen-site-theme';
+    var root = document.documentElement;
+    var stored = window.localStorage.getItem(KEY);
+    if (stored === 'win98' || stored === 'academic') {
+      root.setAttribute('data-site-theme', stored);
+    }
+
+    function sync() {
+      var current = root.getAttribute('data-site-theme') || 'win98';
+      document.querySelectorAll('[data-site-theme-set]').forEach(function (btn) {
+        var active = btn.getAttribute('data-site-theme-set') === current;
+        btn.classList.toggle('is-active', active);
+        btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+      });
+    }
+
+    document.addEventListener('DOMContentLoaded', function () {
+      sync();
+      document.querySelectorAll('[data-site-theme-set]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var mode = btn.getAttribute('data-site-theme-set');
+          root.setAttribute('data-site-theme', mode);
+          window.localStorage.setItem(KEY, mode);
+          sync();
+        });
+      });
+    });
+  })();
+</script>

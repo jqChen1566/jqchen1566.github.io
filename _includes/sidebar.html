@@ -77,29 +77,35 @@
     </nav>
   {% endif %}
 
-  {% if page.lang == 'en' %}
-    {% case page.url %}
-      {% when '/en/' %}{% assign lang_switch_url = '/' %}
-      {% when '/en/about/' %}{% assign lang_switch_url = '/about/' %}
-      {% when '/en/research/' %}{% assign lang_switch_url = '/research/' %}
-      {% when '/en/publications/' %}{% assign lang_switch_url = '/publications/' %}
-      {% when '/en/team/' %}{% assign lang_switch_url = '/team/' %}
-      {% when '/en/contact/' %}{% assign lang_switch_url = '/contact/' %}
-      {% else %}{% assign lang_switch_url = '/' %}
-    {% endcase %}
-    <a class="ac-lang-switch" href="{{ lang_switch_url | relative_url }}"><i class="fas fa-language" aria-hidden="true"></i>中文</a>
-  {% else %}
-    {% case page.url %}
-      {% when '/' %}{% assign lang_switch_url = '/en/' %}
-      {% when '/about/' %}{% assign lang_switch_url = '/en/about/' %}
-      {% when '/research/' %}{% assign lang_switch_url = '/en/research/' %}
-      {% when '/publications/' %}{% assign lang_switch_url = '/en/publications/' %}
-      {% when '/team/' %}{% assign lang_switch_url = '/en/team/' %}
-      {% when '/contact/' %}{% assign lang_switch_url = '/en/contact/' %}
-      {% else %}{% assign lang_switch_url = '/en/' %}
-    {% endcase %}
-    <a class="ac-lang-switch" href="{{ lang_switch_url | relative_url }}"><i class="fas fa-language" aria-hidden="true"></i>English</a>
-  {% endif %}
+  <div class="ac-switches">
+    <div class="ac-theme-switch" role="group" aria-label="Site theme">
+      <button type="button" class="ac-theme-btn" data-site-theme-set="win98">Win98</button>
+      <button type="button" class="ac-theme-btn" data-site-theme-set="academic">{% if page.lang == 'en' %}Academic{% else %}学术{% endif %}</button>
+    </div>
+    {% if page.lang == 'en' %}
+      {% case page.url %}
+        {% when '/en/' %}{% assign lang_switch_url = '/' %}
+        {% when '/en/about/' %}{% assign lang_switch_url = '/about/' %}
+        {% when '/en/research/' %}{% assign lang_switch_url = '/research/' %}
+        {% when '/en/publications/' %}{% assign lang_switch_url = '/publications/' %}
+        {% when '/en/team/' %}{% assign lang_switch_url = '/team/' %}
+        {% when '/en/contact/' %}{% assign lang_switch_url = '/contact/' %}
+        {% else %}{% assign lang_switch_url = '/' %}
+      {% endcase %}
+      <a class="ac-lang-switch" href="{{ lang_switch_url | relative_url }}"><i class="fas fa-language" aria-hidden="true"></i>中文</a>
+    {% else %}
+      {% case page.url %}
+        {% when '/' %}{% assign lang_switch_url = '/en/' %}
+        {% when '/about/' %}{% assign lang_switch_url = '/en/about/' %}
+        {% when '/research/' %}{% assign lang_switch_url = '/en/research/' %}
+        {% when '/publications/' %}{% assign lang_switch_url = '/en/publications/' %}
+        {% when '/team/' %}{% assign lang_switch_url = '/en/team/' %}
+        {% when '/contact/' %}{% assign lang_switch_url = '/en/contact/' %}
+        {% else %}{% assign lang_switch_url = '/en/' %}
+      {% endcase %}
+      <a class="ac-lang-switch" href="{{ lang_switch_url | relative_url }}"><i class="fas fa-language" aria-hidden="true"></i>English</a>
+    {% endif %}
+  </div>
 
   <div class="sidebar-bottom d-flex flex-wrap align-items-center w-100">
     {% unless site.theme_mode == 'light' or site.theme_mode == 'dark' %}
