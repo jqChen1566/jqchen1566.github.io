@@ -931,3 +931,237 @@
 :root[data-site-theme="win98"] .rmap {
   font-size: 12px;
 }
+
+/* Win98 proportion tuning: explicit pixel scale matched to compact windows */
+:root[data-site-theme="win98"] #avatar img {
+  width: 84px !important;
+  height: 84px !important;
+}
+
+:root[data-site-theme="win98"] #sidebar .profile-wrapper {
+  padding: 0.55rem 0.45rem 0.5rem;
+}
+
+:root[data-site-theme="win98"] .ac-hero {
+  padding: 2.6rem 1.15rem 1rem !important;
+}
+
+:root[data-site-theme="win98"] .ac-hero-body {
+  max-width: 34rem;
+}
+
+:root[data-site-theme="win98"] .ac-hero::before {
+  height: 1.75rem;
+  line-height: 1.75rem;
+  padding: 0 0.55rem;
+  font-size: 12px;
+}
+
+:root[data-site-theme="win98"] .ac-motif {
+  width: 190px;
+  height: 190px;
+  right: -6px;
+}
+
+:root[data-site-theme="win98"] .dynamic-title {
+  font-size: 19px !important;
+  font-weight: 700;
+}
+
+:root[data-site-theme="win98"] .ab-section-title {
+  font-size: 16px !important;
+  margin: 18px 0 10px;
+}
+
+:root[data-site-theme="win98"] .ac-name {
+  font-size: 22px !important;
+  margin-bottom: 0.35rem !important;
+}
+
+:root[data-site-theme="win98"] .ac-name-en {
+  font-size: 14px !important;
+  font-weight: 400 !important;
+}
+
+:root[data-site-theme="win98"] .ac-kicker {
+  font-size: 11px !important;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.45rem;
+}
+
+:root[data-site-theme="win98"] .ac-affil {
+  font-size: 12px !important;
+  margin-bottom: 0.6rem;
+}
+
+:root[data-site-theme="win98"] .ab-bio,
+:root[data-site-theme="win98"] .page-lead,
+:root[data-site-theme="win98"] .pub-intro {
+  font-size: 13px !important;
+  line-height: 1.65;
+}
+
+:root[data-site-theme="win98"] .home-about,
+:root[data-site-theme="win98"] .home-highlight,
+:root[data-site-theme="win98"] .ab-card,
+:root[data-site-theme="win98"] .res-card,
+:root[data-site-theme="win98"] .proj-card,
+:root[data-site-theme="win98"] .team-project {
+  padding: 0.9rem 1rem !important;
+}
+
+:root[data-site-theme="win98"] .pub-body {
+  padding: 0.85rem 1rem 0.9rem !important;
+}
+
+:root[data-site-theme="win98"] .home-about p,
+:root[data-site-theme="win98"] .home-highlight p,
+:root[data-site-theme="win98"] .home-news-text,
+:root[data-site-theme="win98"] .res-desc,
+:root[data-site-theme="win98"] .ab-direction p,
+:root[data-site-theme="win98"] .ab-project p,
+:root[data-site-theme="win98"] .team-desc,
+:root[data-site-theme="win98"] .pub-summary {
+  font-size: 13px !important;
+  line-height: 1.6;
+}
+
+:root[data-site-theme="win98"] .home-highlight h3,
+:root[data-site-theme="win98"] .ab-card-title,
+:root[data-site-theme="win98"] .ab-direction-head h3,
+:root[data-site-theme="win98"] .ab-project h3,
+:root[data-site-theme="win98"] .team-project h3,
+:root[data-site-theme="win98"] .res-head h2 {
+  font-size: 14px !important;
+  font-weight: 700;
+}
+
+:root[data-site-theme="win98"] .pub-title {
+  font-size: 14px !important;
+  line-height: 1.45;
+}
+
+:root[data-site-theme="win98"] .pub-authors,
+:root[data-site-theme="win98"] .pub-note,
+:root[data-site-theme="win98"] .pub-doi,
+:root[data-site-theme="win98"] .team-member-name,
+:root[data-site-theme="win98"] .team-member-meta,
+:root[data-site-theme="win98"] .team-advisor-info {
+  font-size: 12px !important;
+}
+
+:root[data-site-theme="win98"] .team-advisor-info span {
+  font-size: 11.5px !important;
+}
+
+:root[data-site-theme="win98"] .ab-honors li {
+  font-size: 12.5px !important;
+  padding: 0.55rem 0.75rem !important;
+}
+
+:root[data-site-theme="win98"] .ab-contact-label {
+  font-size: 11px !important;
+}
+
+:root[data-site-theme="win98"] .ab-contact-value {
+  font-size: 12.5px !important;
+  font-weight: 400 !important;
+}
+
+:root[data-site-theme="win98"] .home-news-item {
+  padding: 0.6rem 0.8rem !important;
+}
+
+:root[data-site-theme="win98"] #sidebar .nav-link {
+  font-size: 12.5px;
+}
+
+:root[data-site-theme="win98"] #sidebar .site-title {
+  font-size: 12.5px;
+}
+
+:root[data-site-theme="win98"] #sidebar .site-subtitle {
+  font-size: 11.5px;
+}
+
+:root[data-site-theme="win98"] #sidebar .ac-theme-btn,
+:root[data-site-theme="win98"] #sidebar .ac-lang-switch {
+  font-size: 11px !important;
+}
+
+:root[data-site-theme="win98"] .ac-btn,
+:root[data-site-theme="win98"] .home-about-links a,
+:root[data-site-theme="win98"] .home-highlight-links a,
+:root[data-site-theme="win98"] .blog-links a,
+:root[data-site-theme="win98"] a.proj-chip {
+  font-size: 12px !important;
+  padding: 3px 10px !important;
+}
+
+:root[data-site-theme="win98"] .ac-focus li,
+:root[data-site-theme="win98"] .ab-tag,
+:root[data-site-theme="win98"] .ab-chip,
+:root[data-site-theme="win98"] .pub-venue,
+:root[data-site-theme="win98"] .pub-venue-preprint,
+:root[data-site-theme="win98"] .team-member-role,
+:root[data-site-theme="win98"] .team-advisor-label,
+:root[data-site-theme="win98"] .home-news-date,
+:root[data-site-theme="win98"] .ab-year {
+  font-size: 11px !important;
+  padding: 1px 6px !important;
+}
+
+:root[data-site-theme="win98"] .pub-year {
+  font-size: 11.5px !important;
+}
+
+:root[data-site-theme="win98"] #panel-wrapper section > .panel-heading:first-child,
+:root[data-site-theme="win98"] #panel-wrapper .ac-keywords-title {
+  font-size: 12px !important;
+}
+
+:root[data-site-theme="win98"] #panel-wrapper .content a,
+:root[data-site-theme="win98"] #panel-wrapper .ac-quicklink-list a {
+  font-size: 12px !important;
+}
+
+:root[data-site-theme="win98"] #panel-wrapper .ac-keywords span {
+  font-size: 11px !important;
+}
+
+:root[data-site-theme="win98"] #panel-wrapper .ac-credit {
+  font-size: 11px !important;
+}
+
+:root[data-site-theme="win98"] #topbar {
+  font-size: 12px;
+}
+
+:root[data-site-theme="win98"] #topbar-title {
+  font-size: 12.5px;
+  font-weight: 700;
+}
+
+:root[data-site-theme="win98"] #search-input {
+  font-size: 12px;
+}
+
+:root[data-site-theme="win98"] #tail-wrapper footer {
+  font-size: 11.5px !important;
+}
+
+:root[data-site-theme="win98"] .notfound {
+  padding: 2rem 1.5rem !important;
+}
+
+:root[data-site-theme="win98"] .notfound-code {
+  font-size: 48px !important;
+}
+
+:root[data-site-theme="win98"] .notfound-title {
+  font-size: 18px !important;
+}
+
+:root[data-site-theme="win98"] .notfound-text {
+  font-size: 12.5px !important;
+}
