@@ -29,7 +29,7 @@ order: 3
   <div class="pub-body">
     <div class="pub-kicker">
       <span class="pub-venue">Organic Chemistry Frontiers</span>
-      <span class="pub-year">2027（2026-12-05 在线）</span>
+      <span class="pub-year">2027（2026-12-04 接收 · 2026-12-05 在线）</span>
     </div>
     <h3 class="pub-title"><a href="https://doi.org/10.1039/d6qo01482h" target="_blank" rel="noopener noreferrer">Substrate-adaptive Pd activation and programmable stereocontrol in cooperative Pd/Co-catalyzed hydrophosphinylation of conjugated π-systems</a></h3>
     <p class="pub-authors">Ruifang Xie, <strong>Jianqi Chen</strong>, Yanting Lan, Juan Li</p>
@@ -45,7 +45,7 @@ order: 3
   <div class="pub-body">
     <div class="pub-kicker">
       <span class="pub-venue">Organic Chemistry Frontiers</span>
-      <span class="pub-year">2026</span>
+      <span class="pub-year">2026（2026-10-15 接收 · 2026-10-16 在线）</span>
     </div>
     <h3 class="pub-title"><a href="https://doi.org/10.1039/d6qo01302c" target="_blank" rel="noopener noreferrer">Mechanistic origin of TBAI-controlled regioselectivity reversal in the palladium-catalyzed hydrocarboxylation of terminal aryl alkynes with oxalic acid</a></h3>
     <p class="pub-authors">Yishi Li, <strong>Jianqi Chen</strong>, Xuyu Qin, Juan Li</p>
