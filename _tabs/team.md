@@ -131,6 +131,7 @@ order: 5
         <span class="team-avatar">邓</span>
         <div>
           <div class="team-member-name">邓皓<span class="team-member-role">项目成员</span></div>
+          <span class="team-member-meta">暨南大学 2025 级化学</span>
         </div>
       </div>
       <div class="team-member">
@@ -143,25 +144,29 @@ order: 5
       <div class="team-member">
         <span class="team-avatar">梁</span>
         <div>
-          <div class="team-member-name">梁梓建<span class="team-member-role">项目成员</span></div>
+          <div class="team-member-name">梁梓健<span class="team-member-role">项目成员</span></div>
+          <span class="team-member-meta">暨南大学 2025 级化学</span>
         </div>
       </div>
       <div class="team-member">
         <span class="team-avatar">王</span>
         <div>
           <div class="team-member-name">王自牧<span class="team-member-role">项目成员</span></div>
+          <span class="team-member-meta">暨南大学 2025 级化学</span>
         </div>
       </div>
       <div class="team-member">
         <span class="team-avatar">邱</span>
         <div>
           <div class="team-member-name">邱一帆<span class="team-member-role">项目成员</span></div>
+          <span class="team-member-meta">暨南大学 2025 级材料科学与工程</span>
         </div>
       </div>
       <div class="team-member">
         <span class="team-avatar">刘</span>
         <div>
           <div class="team-member-name">刘智颖<span class="team-member-role">项目成员</span></div>
+          <span class="team-member-meta">暨南大学 2025 级生物制药</span>
         </div>
       </div>
     </div>
