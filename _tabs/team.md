@@ -17,14 +17,14 @@ order: 5
     </div>
     <h3>神经网络势增强的人工力诱导反应开源工具开发与应用</h3>
     <p class="team-desc">基于 PySCF 与人工力诱导反应方法集成神经网络势，构建 NNP-AFIR 融合工具，提供低成本、自主可控的反应路径搜索方案。</p>
-    <div class="team-members">
-      <div class="team-member">
-        <span class="team-avatar">李</span>
-        <div>
-          <div class="team-member-name">李娟<span class="team-member-role">指导教师</span></div>
-          <span class="team-member-meta">暨南大学化学与材料科学学院 教授</span>
-        </div>
+    <div class="team-advisor">
+      <span class="team-advisor-label">指导老师</span>
+      <div class="team-advisor-info">
+        <strong>李娟</strong> 教授
+        <span>暨南大学化学与材料科学学院</span>
       </div>
+    </div>
+    <div class="team-members">
       <div class="team-member">
         <span class="team-avatar">陈</span>
         <div>
@@ -94,14 +94,14 @@ order: 5
     </div>
     <h3>大语言模型驱动的波函数分析智能体系统</h3>
     <p class="team-desc">面向 Multiwfn 波函数分析软件，构建自然语言输入、任务规划、程序调用、结果解释的智能体系统，获 2026 年度暨南大学“AI+”应用创新大赛决赛二等奖。</p>
-    <div class="team-members">
-      <div class="team-member">
-        <span class="team-avatar">李</span>
-        <div>
-          <div class="team-member-name">李娟<span class="team-member-role">指导教师</span></div>
-          <span class="team-member-meta">暨南大学化学与材料科学学院 教授</span>
-        </div>
+    <div class="team-advisor">
+      <span class="team-advisor-label">指导老师</span>
+      <div class="team-advisor-info">
+        <strong>李娟</strong> 教授
+        <span>暨南大学化学与材料科学学院</span>
       </div>
+    </div>
+    <div class="team-members">
       <div class="team-member">
         <span class="team-avatar">陈</span>
         <div>

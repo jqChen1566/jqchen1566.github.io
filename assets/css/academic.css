@@ -1806,6 +1806,47 @@ textarea,
   margin: 0.75rem 0 0;
 }
 
+.team-advisor {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem 1rem;
+  padding: 0.7rem 0.95rem;
+  margin: 0 0 0.75rem;
+  border-radius: 12px;
+  background: var(--ac-accent-soft);
+  border: 1px solid var(--ac-accent-line);
+  border-left: 3px solid var(--ac-accent);
+}
+
+.team-advisor-label {
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--ac-accent);
+  background: var(--card-bg);
+  border: 1px solid var(--ac-accent-line);
+  border-radius: 999px;
+  padding: 0.12rem 0.6rem;
+  white-space: nowrap;
+}
+
+.team-advisor-info {
+  color: var(--ac-ink);
+  font-size: 0.92rem;
+  line-height: 1.6;
+}
+
+.team-advisor-info strong {
+  font-weight: 700;
+}
+
+.team-advisor-info span {
+  color: var(--ac-muted);
+  font-size: 0.82rem;
+  margin-left: 0.5rem;
+}
+
 .team-members {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
