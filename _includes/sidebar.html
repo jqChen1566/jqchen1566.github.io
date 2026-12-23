@@ -77,13 +77,8 @@
     </nav>
   {% endif %}
 
-  <div class="ac-switches">
-    <div class="ac-theme-switch" role="group" aria-label="Site theme">
-      <button type="button" class="ac-theme-btn" data-site-theme-set="win98">Win98</button>
-      <button type="button" class="ac-theme-btn" data-site-theme-set="academic">{% if page.lang == 'en' %}Academic{% else %}学术{% endif %}</button>
-    </div>
-    {% if page.lang == 'en' %}
-      {% case page.url %}
+  {% if page.lang == 'en' %}
+    {% case page.url %}
         {% when '/en/' %}{% assign lang_switch_url = '/' %}
         {% when '/en/about/' %}{% assign lang_switch_url = '/about/' %}
         {% when '/en/research/' %}{% assign lang_switch_url = '/research/' %}
@@ -105,7 +100,6 @@
       {% endcase %}
       <a class="ac-lang-switch" href="{{ lang_switch_url | relative_url }}"><i class="fas fa-language" aria-hidden="true"></i>English</a>
     {% endif %}
-  </div>
 
   <div class="sidebar-bottom d-flex flex-wrap align-items-center w-100">
     {% unless site.theme_mode == 'light' or site.theme_mode == 'dark' %}

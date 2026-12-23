@@ -1557,49 +1557,11 @@ a.proj-chip:hover {
   gap: 0.55rem;
 }
 
-.ac-switches {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.4rem;
-  margin: 0 0 0.7rem 0.25rem;
-}
-
-.ac-theme-switch {
-  display: inline-flex;
-  gap: 0.25rem;
-}
-
-.ac-theme-btn {
-  display: inline-flex;
-  align-items: center;
-  font: inherit;
-  font-size: 0.75rem;
-  font-weight: 600;
-  line-height: 1.5;
-  padding: 0.22rem 0.65rem;
-  border-radius: 999px;
-  border: 1px solid var(--ac-hero-border);
-  background: transparent;
-  color: var(--ac-muted);
-  cursor: pointer;
-}
-
-.ac-theme-btn:hover {
-  color: var(--ac-accent);
-  border-color: var(--ac-accent-line);
-}
-
-.ac-theme-btn.is-active {
-  color: var(--ac-accent);
-  background: var(--ac-accent-soft);
-  border-color: var(--ac-accent-line);
-}
-
 .ac-lang-switch {
   display: inline-flex;
   align-items: center;
   gap: 0.35rem;
+  margin: 0 0 0.7rem 0.25rem;
   padding: 0.22rem 0.7rem;
   border-radius: 999px;
   border: 1px solid var(--ac-accent-line);
