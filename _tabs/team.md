@@ -144,7 +144,7 @@ order: 5
       <div class="team-member">
         <span class="team-avatar">梁</span>
         <div>
-          <div class="team-member-name">梁梓健<span class="team-member-role">项目成员</span></div>
+          <div class="team-member-name">梁梓建<span class="team-member-role">项目成员</span></div>
           <span class="team-member-meta">暨南大学 2025 级化学</span>
         </div>
       </div>
