@@ -5,9 +5,13 @@ icon: fas fa-atom
 order: 2
 ---
 
-{% include research-map.html %}
-
 <p class="page-lead">研究围绕重元素体系的相对论电子结构、金属配合物的机器学习建模与过渡金属催化机理展开。</p>
+
+<h2 class="ab-section-title">Our Research Field · 研究版图</h2>
+
+{% include research-field.html %}
+
+<h2 class="ab-section-title">研究方向与成果</h2>
 
 <article class="res-card">
   <div class="res-head">

@@ -1,0 +1,26 @@
+{% assign rf_lang = page.lang | default: 'zh' %}
+{% assign fields = site.data.research_fields[rf_lang] %}
+<div class="rf-field">
+  {% for item in fields %}
+    <article class="rf-panel {{ item.cls }}">
+      <div class="rf-copy">
+        <span class="rf-index">{{ item.index }}</span>
+        <h3 class="rf-title">{{ item.title }}</h3>
+        <p class="rf-sub">{{ item.sub }}</p>
+        <p class="rf-desc">{{ item.desc }}</p>
+        <ul class="rf-tags">
+          {% for tag in item.tags %}
+            <li>{{ tag }}</li>
+          {% endfor %}
+        </ul>
+      </div>
+      <div class="rf-art">
+        {% case item.art %}
+          {% when 'heavy' %}{% include rf-art-heavy.html %}
+          {% when 'info' %}{% include rf-art-info.html %}
+          {% when 'cat' %}{% include rf-art-cat.html %}
+        {% endcase %}
+      </div>
+    </article>
+  {% endfor %}
+</div>

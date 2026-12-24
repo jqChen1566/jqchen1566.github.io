@@ -5,9 +5,13 @@ lang: en
 permalink: /en/research/
 ---
 
-{% include research-map.html %}
-
 <p class="page-lead">My research connects relativistic electronic structure of heavy elements, machine-learning modelling of metal complexes, and mechanisms of transition-metal catalysis.</p>
+
+<h2 class="ab-section-title">Our Research Field</h2>
+
+{% include research-field.html %}
+
+<h2 class="ab-section-title">Research directions &amp; outputs</h2>
 
 <article class="res-card">
   <div class="res-head">

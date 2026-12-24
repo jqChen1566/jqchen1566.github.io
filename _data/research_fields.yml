@@ -1,0 +1,69 @@
+zh:
+  - index: "01"
+    cls: rf-heavy
+    art: heavy
+    title: 重元素量子化学
+    sub: 镧系、锕系与超重元素的相对论电子结构
+    desc: 围绕镧系、锕系与超重元素，发展可微多参考方法（CASSCF/NEVPT2）与相对论电子结构方法，刻画自旋-轨道耦合、旋量活性空间与核极化效应。
+    tags:
+      - CASSCF / NEVPT2
+      - 自旋-轨道耦合
+      - 旋量活性空间
+      - 核极化势
+  - index: "02"
+    cls: rf-info
+    art: info
+    title: 化学信息学
+    sub: 金属配合物的机器学习与可解释建模
+    desc: 以金属配合物为对象，比较键约束图注意力与几何感知消息传递，构建组成描述符、图神经网络与机器学习势，并量化预测不确定性。
+    tags:
+      - 图神经网络
+      - tmQM 数据集
+      - 机器学习势
+      - 可解释性
+  - index: "03"
+    cls: rf-cat
+    art: cat
+    title: 过渡金属催化
+    sub: 反应机理与选择性的密度泛函理论研究
+    desc: 用密度泛函理论解析 Pd/Co 协同氢膦化与 TBAI 调控钯催化氢羧化的机理，追踪区域选择性与立体控制的电子结构来源。
+    tags:
+      - Pd / Co 协同催化
+      - 区域选择性
+      - 立体控制
+      - DFT 机理
+
+en:
+  - index: "01"
+    cls: rf-heavy
+    art: heavy
+    title: Heavy-element quantum chemistry
+    sub: Relativistic electronic structure of lanthanides, actinides, and superheavy elements
+    desc: Differentiable multireference methods (CASSCF/NEVPT2) and relativistic electronic-structure theory for lanthanides, actinides, and superheavy elements, including spin–orbit coupling, spinor active spaces, and core-polarization effects.
+    tags:
+      - CASSCF / NEVPT2
+      - Spin–orbit coupling
+      - Spinor active spaces
+      - Core-polarization potential
+  - index: "02"
+    cls: rf-info
+    art: info
+    title: Cheminformatics
+    sub: Machine learning and interpretable modelling for metal complexes
+    desc: Bond-restricted graph attention versus geometry-aware message passing for metal-complex property prediction, composition descriptors, graph neural networks, machine-learned potentials, and uncertainty quantification.
+    tags:
+      - Graph neural networks
+      - tmQM dataset
+      - Machine-learned potentials
+      - Interpretability
+  - index: "03"
+    cls: rf-cat
+    art: cat
+    title: Transition-metal catalysis
+    sub: Mechanistic DFT studies of reactivity and selectivity
+    desc: DFT mechanistic studies of cooperative Pd/Co-catalyzed hydrophosphinylation and TBAI-controlled palladium-catalyzed hydrocarboxylation, tracing the electronic origins of regioselectivity and stereocontrol.
+    tags:
+      - Pd / Co catalysis
+      - Regioselectivity
+      - Stereocontrol
+      - DFT mechanisms
