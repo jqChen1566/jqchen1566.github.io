@@ -2059,3 +2059,293 @@ textarea,
     max-width: 360px;
   }
 }
+
+@media (max-width: 991.98px) {
+  .rf-panel {
+    grid-template-columns: 1fr;
+    gap: 0.6rem;
+  }
+
+  .rf-art svg {
+    max-width: 420px;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .ac-hero {
+    padding: 1.3rem 1.05rem 1.2rem;
+    border-radius: 16px;
+  }
+
+  .ac-motif {
+    width: 190px;
+    height: 190px;
+    right: -85px;
+    opacity: 0.18;
+  }
+
+  .ac-kicker {
+    font-size: 0.7rem;
+    letter-spacing: 0.1em;
+    margin-bottom: 0.55rem;
+  }
+
+  .ac-name {
+    font-size: 1.85rem;
+    margin-bottom: 0.35rem;
+  }
+
+  .ac-name-en {
+    font-size: 0.46em;
+    margin-left: 0.35rem;
+  }
+
+  .ac-affil {
+    font-size: 0.86rem;
+    margin-bottom: 0.75rem;
+  }
+
+  .ac-focus {
+    gap: 0.35rem;
+    margin-bottom: 0.9rem;
+  }
+
+  .ac-focus li {
+    font-size: 0.76rem;
+    padding: 0.25rem 0.65rem;
+  }
+
+  .ac-actions {
+    gap: 0.45rem;
+  }
+
+  .ac-btn {
+    font-size: 0.8rem;
+    padding: 0.5rem 0.85rem;
+  }
+
+  .ab-section-title {
+    font-size: 1.1rem;
+    margin: 1.5rem 0 0.8rem;
+  }
+
+  .home-about,
+  .home-highlight,
+  .ab-card,
+  .res-card,
+  .proj-card,
+  .team-project,
+  .proj-notes a,
+  .home-news-item {
+    padding: 0.9rem 0.95rem;
+  }
+
+  .home-news-item {
+    gap: 0.35rem;
+  }
+
+  .home-news-date {
+    align-self: flex-start;
+  }
+
+  .home-about p,
+  .home-highlight p,
+  .home-news-text,
+  .res-desc,
+  .ab-direction p,
+  .ab-project p,
+  .team-desc,
+  .pub-summary,
+  .ab-bio,
+  .page-lead {
+    font-size: 0.88rem;
+    line-height: 1.72;
+  }
+
+  .home-about-links a,
+  .home-highlight-links a,
+  .blog-links a {
+    padding: 0.42rem 0.8rem;
+    font-size: 0.78rem;
+  }
+
+  .home-highlight h3,
+  .ab-card-title,
+  .ab-direction-head h3,
+  .ab-project h3,
+  .team-project h3 {
+    font-size: 1rem;
+  }
+
+  .home-highlight p {
+    margin-bottom: 0.7rem;
+  }
+
+  .res-head {
+    gap: 0.65rem;
+    margin-bottom: 0.6rem;
+  }
+
+  .res-head h2 {
+    font-size: 1.02rem;
+  }
+
+  .res-icon {
+    width: 2.1rem;
+    height: 2.1rem;
+    font-size: 0.9rem;
+  }
+
+  .res-item {
+    font-size: 0.84rem;
+    line-height: 1.6;
+  }
+
+  .pub-card {
+    border-radius: 14px;
+  }
+
+  .pub-body {
+    padding: 0.95rem 1rem 1rem;
+  }
+
+  .pub-grid .pub-body {
+    padding: 0.95rem 1rem;
+  }
+
+  .pub-figure {
+    padding: 0.65rem;
+  }
+
+  .pub-kicker {
+    gap: 0.4rem;
+    margin-bottom: 0.55rem;
+  }
+
+  .pub-venue {
+    font-size: 0.72rem;
+    padding: 0.16rem 0.55rem;
+  }
+
+  .pub-year {
+    font-size: 0.74rem;
+  }
+
+  .pub-title {
+    font-size: 0.98rem;
+    line-height: 1.5;
+  }
+
+  .pub-authors {
+    font-size: 0.84rem;
+    margin-bottom: 0.55rem;
+  }
+
+  .pub-summary {
+    margin-bottom: 0.7rem;
+  }
+
+  .rf-panel {
+    padding: 1rem 0.95rem 0.9rem;
+    border-radius: 16px;
+  }
+
+  .rf-title {
+    font-size: 1.12rem;
+  }
+
+  .rf-sub {
+    font-size: 0.76rem;
+  }
+
+  .rf-desc {
+    font-size: 0.86rem;
+    line-height: 1.68;
+    margin-bottom: 0.75rem;
+  }
+
+  .rf-tags li {
+    font-size: 0.7rem;
+    padding: 0.15rem 0.5rem;
+  }
+
+  .rf-art svg {
+    max-width: 300px;
+  }
+
+  .team-members {
+    gap: 0.5rem;
+  }
+
+  .team-member {
+    padding: 0.65rem 0.7rem;
+    gap: 0.55rem;
+  }
+
+  .team-member-name {
+    font-size: 0.88rem;
+  }
+
+  .team-member-meta {
+    font-size: 0.78rem;
+  }
+
+  .team-avatar {
+    width: 1.9rem;
+    height: 1.9rem;
+    font-size: 0.78rem;
+  }
+
+  .team-advisor {
+    padding: 0.6rem 0.75rem;
+    gap: 0.4rem 0.7rem;
+  }
+
+  .team-advisor-info span {
+    display: block;
+    margin-left: 0;
+    margin-top: 0.1rem;
+  }
+
+  .ab-honors li {
+    padding: 0.7rem 0.8rem;
+    font-size: 0.86rem;
+  }
+
+  .ab-contact {
+    padding: 0.8rem 0.85rem;
+    gap: 0.7rem;
+  }
+
+  .ab-contact-icon {
+    width: 2.15rem;
+    height: 2.15rem;
+    font-size: 0.9rem;
+  }
+
+  .ab-contact-value {
+    font-size: 0.82rem;
+  }
+
+  .notfound {
+    padding: 1.6rem 1rem;
+  }
+
+  .notfound-code {
+    font-size: 4rem;
+  }
+
+  .notfound-title {
+    font-size: 1.3rem;
+  }
+
+  .notfound-links .ac-btn {
+    padding: 0.5rem 0.8rem;
+  }
+
+  #tail-wrapper footer {
+    font-size: 0.8rem;
+    line-height: 1.6;
+    padding: 0.8rem !important;
+  }
+}
