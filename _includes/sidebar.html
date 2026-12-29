@@ -42,6 +42,9 @@
         <li class="nav-item{% if page.url == '/en/team/' %} active{% endif %}">
           <a href="{{ '/en/team/' | relative_url }}" class="nav-link"><i class="fa-fw fas fa-users"></i><span>TEAM</span></a>
         </li>
+        <li class="nav-item{% if page.url == '/en/resources/' %} active{% endif %}">
+          <a href="{{ '/en/resources/' | relative_url }}" class="nav-link"><i class="fa-fw fas fa-folder-open"></i><span>RESOURCES</span></a>
+        </li>
         <li class="nav-item{% if page.url == '/blog/' %} active{% endif %}">
           <a href="{{ '/blog/' | relative_url }}" class="nav-link"><i class="fa-fw fas fa-pen-nib"></i><span>BLOG</span></a>
         </li>
@@ -84,6 +87,7 @@
         {% when '/en/research/' %}{% assign lang_switch_url = '/research/' %}
         {% when '/en/publications/' %}{% assign lang_switch_url = '/publications/' %}
         {% when '/en/team/' %}{% assign lang_switch_url = '/team/' %}
+        {% when '/en/resources/' %}{% assign lang_switch_url = '/resources/' %}
         {% when '/en/contact/' %}{% assign lang_switch_url = '/contact/' %}
         {% else %}{% assign lang_switch_url = '/' %}
       {% endcase %}
@@ -95,6 +99,7 @@
         {% when '/research/' %}{% assign lang_switch_url = '/en/research/' %}
         {% when '/publications/' %}{% assign lang_switch_url = '/en/publications/' %}
         {% when '/team/' %}{% assign lang_switch_url = '/en/team/' %}
+        {% when '/resources/' %}{% assign lang_switch_url = '/en/resources/' %}
         {% when '/contact/' %}{% assign lang_switch_url = '/en/contact/' %}
         {% else %}{% assign lang_switch_url = '/en/' %}
       {% endcase %}

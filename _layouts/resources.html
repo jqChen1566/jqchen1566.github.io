@@ -1,0 +1,38 @@
+---
+layout: default
+---
+
+{% include lang.html %}
+
+{% assign lang_key = page.lang | default: 'zh' %}
+{% assign res = site.data.resources[lang_key] %}
+
+<article class="px-1">
+  <h1 class="dynamic-title">{{ page.title }}</h1>
+  <p class="page-lead">{{ res.lead }}</p>
+
+  {% for section in res.sections %}
+    <h2 class="ab-section-title">{{ section.title }}</h2>
+    <div class="proj-grid">
+      {% for item in section.items %}
+        <article class="proj-card">
+          <div class="proj-head">
+            <i class="fas fa-folder-open" aria-hidden="true"></i>
+            <a href="https://github.com/jqChen1566/{{ item.repo }}" target="_blank" rel="noopener noreferrer">{{ item.name }}</a>
+            <i class="fas fa-arrow-up-right-from-square proj-arrow" aria-hidden="true"></i>
+          </div>
+          <p>{{ item.desc }}</p>
+          <div class="proj-meta">
+            <span class="proj-chip lib-repo">{{ item.repo }}</span>
+            {% for tag in item.meta %}
+              <span class="proj-chip">{{ tag }}</span>
+            {% endfor %}
+            {% if item.blog %}
+              <a class="proj-chip proj-chip-accent" href="{{ item.blog | relative_url }}">{{ item.blog_label | default: '博客笔记' }}</a>
+            {% endif %}
+          </div>
+        </article>
+      {% endfor %}
+    </div>
+  {% endfor %}
+</article>

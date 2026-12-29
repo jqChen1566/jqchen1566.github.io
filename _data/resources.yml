@@ -1,0 +1,103 @@
+zh:
+  lead: 课程复习资料与笔记仓库按学科分类整理，全部托管在 GitHub；部分笔记同时有博客文章。
+  sections:
+    - title: 化学专业课程
+      items:
+        - name: 分析化学复习笔记
+          repo: analytical-chemistry-review-notes
+          desc: 考试导向的分析化学复习笔记，覆盖误差理论、四大滴定与吸光光度法。
+          meta: [Markdown, 考试复习]
+          blog: /posts/analytical-chemistry-notes/
+          blog_label: 博客笔记
+        - name: 无机化学 II 复习笔记
+          repo: inorganic-chemistry-II
+          desc: 元素化学全复习笔记，覆盖主族与过渡元素，含思维框架、表格化对比、考点分级与方程式汇总。
+          meta: [Markdown, 考试复习]
+          blog: /posts/inorganic-chemistry-notes/
+          blog_label: 博客笔记
+        - name: 物理化学复习提纲
+          repo: physical-chemistry-review-notes
+          desc: 物理化学复习提纲完整版与精简版，含 PDF、离线 HTML、LaTeX/TikZ 源码与构建脚本。
+          meta: [PDF, LaTeX, HTML]
+        - name: 电化学与新能源学习指南
+          repo: electrochemistry-new-energy-review-notes
+          desc: 电化学与新能源图解 LaTeX 学习指南，含 145 页 PDF、LaTeX 源码、题库解答与双语索引。
+          meta: [PDF, LaTeX]
+        - name: 化学与化工英语复习笔记
+          repo: chemistry-english-review-notes
+          desc: 化学与化工英语复习笔记，提供 Markdown、LaTeX PDF 与离线 HTML；未收录原始课程材料。
+          meta: [PDF, HTML, LaTeX, Markdown]
+    - title: 数理基础
+      items:
+        - name: 线性代数复习笔记
+          repo: linear-algebra-review-notes
+          desc: 线性代数复习笔记完整版与精简版，含 Markdown、HTML、Word、PDF 输出与 LaTeX 源码。
+          meta: [PDF, HTML, Word, LaTeX]
+        - name: 大学物理期末复习资料
+          repo: university-physics-review-notes
+          desc: 《大学物理（全一册）》第 1–11 章期末复习资料，LaTeX PDF 与单文件 HTML，含教材例题、课件例题、课件习题与 41 道作业题。
+          meta: [PDF, HTML, LaTeX]
+    - title: 通识与公共课
+      items:
+        - name: 现代中国史复习笔记
+          repo: modern-chinese-history-review-notes
+          desc: 考试导向的现代中国史复习笔记，含 Markdown、HTML、Word 与 LaTeX/PDF 输出；教材与原始参考资料未收录。
+          meta: [PDF, HTML, Word, LaTeX]
+        - name: 思想道德与法治复习笔记
+          repo: Ethics-and-Law-Review-Materials
+          desc: 《思想道德与法治》（2023 版）课程复习笔记，覆盖全部六章，含精华版与详细版。
+          meta: [复习笔记]
+          blog: /posts/ethics-law-notes/
+          blog_label: 博客笔记
+
+en:
+  lead: Course review notes and study-material repositories, grouped by subject and hosted on GitHub. Some notes also have blog posts.
+  sections:
+    - title: Chemistry courses
+      items:
+        - name: Analytical Chemistry review notes
+          repo: analytical-chemistry-review-notes
+          desc: Concise, exam-focused review notes for university-level Analytical Chemistry, covering error theory, four titrations, and spectrophotometry.
+          meta: [Markdown, Exam review]
+          blog: /posts/analytical-chemistry-notes/
+          blog_label: Blog post
+        - name: Inorganic Chemistry II review notes
+          repo: inorganic-chemistry-II
+          desc: Concise, exam-focused review notes for Inorganic Chemistry (element chemistry), covering main-group and transition elements with structured frameworks and equation summaries.
+          meta: [Markdown, Exam review]
+          blog: /posts/inorganic-chemistry-notes/
+          blog_label: Blog post
+        - name: Physical Chemistry review outline
+          repo: physical-chemistry-review-notes
+          desc: Physical chemistry review outline in full and compact editions, with PDF, offline HTML, LaTeX/TikZ source, and build scripts.
+          meta: [PDF, LaTeX, HTML]
+        - name: Electrochemistry & New Energy study guide
+          repo: electrochemistry-new-energy-review-notes
+          desc: 'Illustrated LaTeX study guide for Electrochemistry and New Energy: 145-page PDF, LaTeX source, question-bank solutions, and bilingual indexes.'
+          meta: [PDF, LaTeX]
+        - name: Chemistry & Chemical Engineering English review notes
+          repo: chemistry-english-review-notes
+          desc: Chemistry and chemical engineering English review notes with Markdown, LaTeX PDF, and offline HTML; original course materials excluded.
+          meta: [PDF, HTML, LaTeX, Markdown]
+    - title: Mathematics & Physics
+      items:
+        - name: Linear Algebra review notes
+          repo: linear-algebra-review-notes
+          desc: Linear algebra review notes in full and compact editions, with Markdown, HTML, Word, PDF outputs, and LaTeX source.
+          meta: [PDF, HTML, Word, LaTeX]
+        - name: University Physics final-exam materials
+          repo: university-physics-review-notes
+          desc: 'Final-exam review materials for University Physics (Chapters 1–11): LaTeX PDF and a single-file HTML edition with textbook examples, lecture examples, exercises, and 41 homework problems.'
+          meta: [PDF, HTML, LaTeX]
+    - title: General & Public Courses
+      items:
+        - name: Modern Chinese History review notes
+          repo: modern-chinese-history-review-notes
+          desc: Exam-focused review notes for Modern Chinese History, with Markdown, HTML, Word, and LaTeX/PDF outputs; textbook and original reference materials excluded.
+          meta: [PDF, HTML, Word, LaTeX]
+        - name: Ethics and Law review notes
+          repo: Ethics-and-Law-Review-Materials
+          desc: Review notes for the “Ethics and Law” course (2023 edition), covering all six chapters in concise and detailed versions.
+          meta: [Review notes]
+          blog: /posts/ethics-law-notes/
+          blog_label: Blog post

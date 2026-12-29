@@ -5,7 +5,7 @@ icon: fas fa-code
 order: 4
 ---
 
-<p class="page-lead">科研项目、开源计算化学工具与课程笔记。开源工具为本人创建并维护的仓库；项目团队见 <a href="{{ '/team/' | relative_url }}">项目组</a>。</p>
+<p class="page-lead">科研项目与开源计算化学工具。开源工具为本人创建并维护的仓库；课程复习资料见 <a href="{{ '/resources/' | relative_url }}">资料</a>，项目团队见 <a href="{{ '/team/' | relative_url }}">项目组</a>。</p>
 
 <h2 class="ab-section-title">科研项目</h2>
 <div class="ab-grid ab-grid-2">
@@ -76,11 +76,4 @@ order: 4
     <p>基于 RDKit 与 AutoGluon 的催化剂产率预测工具。</p>
     <div class="proj-meta"><span class="proj-chip">MIT</span></div>
   </article>
-</div>
-
-<h2 class="ab-section-title">课程笔记</h2>
-<div class="proj-notes">
-  <a href="https://github.com/jqChen1566/analytical-chemistry-review-notes" target="_blank" rel="noopener noreferrer"><i class="fas fa-book" aria-hidden="true"></i>分析化学考试导向复习笔记</a>
-  <a href="https://github.com/jqChen1566/inorganic-chemistry-II" target="_blank" rel="noopener noreferrer"><i class="fas fa-book" aria-hidden="true"></i>无机化学 II 元素化学复习笔记</a>
-  <a href="https://github.com/jqChen1566/Ethics-and-Law-Review-Materials" target="_blank" rel="noopener noreferrer"><i class="fas fa-book" aria-hidden="true"></i>思想道德与法治复习资料</a>
 </div>
