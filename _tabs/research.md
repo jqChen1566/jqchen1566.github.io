@@ -11,6 +11,9 @@ order: 2
 
 {% include research-field.html %}
 
+<h2 class="ab-section-title">三大技术栈</h2>
+{% include tech-stack.html %}
+
 <h2 class="ab-section-title">研究方向与成果</h2>
 
 <article class="res-card">

@@ -11,6 +11,9 @@ permalink: /en/research/
 
 {% include research-field.html %}
 
+<h2 class="ab-section-title">Technology stack</h2>
+{% include tech-stack.html %}
+
 <h2 class="ab-section-title">Research directions &amp; outputs</h2>
 
 <article class="res-card">
