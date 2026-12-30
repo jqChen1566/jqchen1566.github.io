@@ -1,0 +1,73 @@
+zh:
+  - index: "01"
+    key: ad
+    cls: tech-ad
+    icon: fas fa-square-root-variable
+    title: 自动微分技术
+    en: Automatic differentiation
+    desc: 基于 JAX 与 PyTorch 的可微电子结构方法，覆盖 CASSCF/NEVPT2 能量与解析导数、核极化势解析梯度以及可微交换关联核学习。
+    tags:
+      - name: JAX / PyTorch
+      - name: cppgrad
+        url: https://github.com/jqChen1566/cppgrad
+      - name: 可微多参考方法
+  - index: "02"
+    key: mlip
+    cls: tech-mlip
+    icon: fas fa-atom
+    title: 机器学习势技术
+    en: Machine-learned potentials
+    desc: 将 MACE、AIMNet2 等机器学习势接入 SCINE/Chemoton 反应路径搜索，通过委员会分歧量化不确定性，并在高不确定结构上回退到 ORCA。
+    tags:
+      - name: JNUScout
+        url: https://github.com/jqChen1566/jnu-scout
+      - name: MACE / AIMNet2
+      - name: 不确定性量化
+  - index: "03"
+    key: llm
+    cls: tech-llm
+    icon: fas fa-robot
+    title: LLM 智能体技术
+    en: Large language model agents
+    desc: 面向计算化学工作流的大语言模型智能体：自然语言输入、任务规划、程序调用与结果解释，已应用于 Multiwfn 波函数分析智能体系统。
+    tags:
+      - name: 波函数分析智能体
+      - name: 检索增强生成
+      - name: Multiwfn
+
+en:
+  - index: "01"
+    key: ad
+    cls: tech-ad
+    icon: fas fa-square-root-variable
+    title: Automatic differentiation
+    en: Differentiable electronic structure
+    desc: Differentiable electronic-structure methods built on JAX and PyTorch, covering CASSCF/NEVPT2 energies and analytic derivatives, analytic core-polarization gradients, and differentiable exchange-correlation kernel learning.
+    tags:
+      - name: JAX / PyTorch
+      - name: cppgrad
+        url: https://github.com/jqChen1566/cppgrad
+      - name: Differentiable multireference
+  - index: "02"
+    key: mlip
+    cls: tech-mlip
+    icon: fas fa-atom
+    title: Machine-learned potentials
+    en: MLIPs for reaction-path search
+    desc: MACE and AIMNet2 machine-learned potentials integrated into SCINE/Chemoton reaction-path search, with committee-disagreement uncertainty quantification and ORCA fallback for high-uncertainty geometries.
+    tags:
+      - name: JNUScout
+        url: https://github.com/jqChen1566/jnu-scout
+      - name: MACE / AIMNet2
+      - name: Uncertainty quantification
+  - index: "03"
+    key: llm
+    cls: tech-llm
+    icon: fas fa-robot
+    title: LLM agents
+    en: Large language model agents
+    desc: Large-language-model agents for computational-chemistry workflows, from natural-language input and task planning to program calling and result interpretation, applied in the Multiwfn wavefunction-analysis agent system.
+    tags:
+      - name: Wavefunction-analysis agent
+      - name: Retrieval-augmented generation
+      - name: Multiwfn
